@@ -1,1 +1,1 @@
-# students-ai-pipeline
+# Students AI Usage Pipeline
